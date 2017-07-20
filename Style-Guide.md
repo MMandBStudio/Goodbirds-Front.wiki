@@ -17,9 +17,9 @@ Hero heading - Renner Light 56px
 
 Sub Heading, Nav - Renner Bold 24px
 
-<h3> - Renner Light 36px
+h3 - Renner Light 36px
 
-<p> Renner Book 24px
+p - Renner Book 24px
 
 Button - Renner Book 20px
 

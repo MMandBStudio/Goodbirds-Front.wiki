@@ -1,4 +1,4 @@
-# Welcome to the Goodbirds-Front wiki!
+# Goodbirds Overview
 
 Goodbirds enables small to medium sized businesses grow their business via sales promotion,
 customer loyalty and member get member initiatives. Goodbirds is software as a service (SaaS)

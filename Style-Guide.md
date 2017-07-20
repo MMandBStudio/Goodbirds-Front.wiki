@@ -1,7 +1,7 @@
 # Goodbirds Style Guide
 Colour & font guide for the Goodbirds front end
 
-## Colours:
+### Colours:
 
 Headings: #2d2d2d
 
@@ -11,7 +11,7 @@ Dark Red: #792822
 
 Lighter Red for links hover: #9e0b0f
 
-## Sizes:
+### Sizes:
 
 Hero heading - Renner Light 56px
 

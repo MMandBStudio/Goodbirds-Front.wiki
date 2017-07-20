@@ -2,16 +2,16 @@
 
 Get some content nailed down answer these simple questions:
 
-1. What's happening this week in your business? 
-Developing concepts for Goodbirds
+1. What's happening this week in your business?
+_Developing concepts for Goodbirds_
 2. What is the next seasonal event in the calendar?
-Summer Holidays and August Bank Holiday
+_Summer Holidays and August Bank Holiday_
 3. Who's celebrating this year and why. (Can be friends, family, football, film launch... or anything beginning with F?)
-Daughter’s first day of school
+_Daughter’s first day of school_
 4. What's the next new thing in your industry?
-Prevent getting hacked and updating passwords
+_Prevent getting hacked and updating passwords_
 5. Who deserves a special mention. / What made you smile recently. A customer? A sporting hero? A book? A song?
-My friend who shops till she drops - hey she could be your next customer!
+_My friend who shops till she drops - hey she could be your next customer!_
 
 ## Set 2
 
